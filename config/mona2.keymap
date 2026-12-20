@@ -117,10 +117,10 @@
 
         layer_1 {
             bindings = <
-&trans   &kp NUMBER_7  &kp N8        &kp N9        &kp NUMBER_9                       &trans    &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &trans     &kp NUMBER_0
-&kp N0   &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp NUMBER_6            &kp ASTRK  &trans    &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp EQUAL  &kp INTERNATIONAL_3
-&kp DOT  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_3  &trans    &kp SLASH  &trans    &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp DEL    &kp PIPE
-&trans   &trans        &kp PERIOD    &trans        &trans        &trans    &kp MINUS  &kp PLUS                                                          &trans
+&kp ASTERISK  &kp NUMBER_7  &kp N8        &kp N9        &kp PLUS                        &trans    &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp PIPE   &kp NUMBER_0
+&kp N0        &kp NUMBER_4  &kp N5        &kp NUMBER_6  &kp MINUS            &kp ASTRK  &trans    &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp EQUAL  &kp INTERNATIONAL_3
+&kp DOT       &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp SLASH  &trans    &kp SLASH  &trans    &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp DLLR   &trans
+&trans        &trans        &kp PERIOD    &trans        &trans     &trans    &kp DEL    &kp PLUS                                                          &trans
             >;
 
             sensor-bindings = <&scroll_right_left>;
