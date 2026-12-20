@@ -44,21 +44,21 @@ layers:
   - {t: LANG1, h: RIGHT COMMAND}
   - GLOBE
   '1':
-  - {t: ▽, type: trans}
+  - '*'
   - '7'
   - '8'
   - '9'
-  - '9'
+  - +
   - {t: ▽, type: trans}
   - '['
   - ']'
-  - {t: ▽, type: trans}
+  - '|'
   - '0'
   - '0'
   - '4'
   - '5'
   - '6'
-  - '6'
+  - '-'
   - '*'
   - {t: ▽, type: trans}
   - (
@@ -69,21 +69,21 @@ layers:
   - '1'
   - '2'
   - '3'
-  - '3'
+  - /
   - {t: ▽, type: trans}
   - /
   - {t: ▽, type: trans}
   - '{'
   - '}'
-  - DEL
-  - '|'
+  - $
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - .
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '-'
+  - DEL
   - +
   - {t: ▽, type: trans}
   '2':
